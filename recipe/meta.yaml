@@ -3,7 +3,7 @@
 
 package:
   name: r-opennlpdata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 808e9fe3c50ff0d52b3e0b1643ca17fb85a32412ed1a460caebed32f3d49410d
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
